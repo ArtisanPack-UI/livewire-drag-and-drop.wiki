@@ -1,9 +1,6 @@
 ---
 title: Home
 ---
----
-title: Home
----
 
 # ArtisanPack UI Livewire Drag and Drop
 
